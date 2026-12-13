@@ -1,0 +1,11 @@
+2026-12-13 21:48:47,014 INFO    MainThread:10104 [wandb_init.py:setup_run_log_directory():744] Logging user logs to /home/jakusz-linux/MyComputer/uni/ML_powietrze/src/ml_powietrze/wandb/run-20261213_214847-xlnkfuch/logs/debug.log
+2026-12-13 21:48:47,014 INFO    MainThread:10104 [wandb_init.py:setup_run_log_directory():745] Logging internal logs to /home/jakusz-linux/MyComputer/uni/ML_powietrze/src/ml_powietrze/wandb/run-20261213_214847-xlnkfuch/logs/debug-internal.log
+2026-12-13 21:48:47,014 INFO    MainThread:10104 [wandb_init.py:init():788] calling init triggers
+2026-12-13 21:48:47,014 INFO    MainThread:10104 [wandb_init.py:init():793] wandb.init called with sweep_config: {}
+config: {'val_pct': 0.2, 'features': ['pm25_lag_00', 'pm25_lag_01', 'pm25_lag_02', 'pm25_lag_03', 'pm25_lag_04', 'pm25_lag_05', 'pm25_lag_06', 'pm25_lag_07', 'pm25_lag_08', 'pm25_lag_09', 'pm25_lag_10', 'pm25_lag_11', 'pm25_lag_12', 'pm25_lag_13', 'pm25_lag_14', 'pm25_lag_15', 'pm25_lag_16', 'pm25_lag_17', 'pm25_lag_18', 'pm25_lag_19', 'pm25_lag_20', 'pm25_lag_21', 'pm25_lag_22', 'pm25_lag_23', 'heating', 'station_id', 'voivodeship', 'hour_sin', 'hour_cos', 'weekday_sin', 'weekday_cos', 'pm_mean', 'pm_max', 'pm_trend'], 'model': 'naive', 'constant': 0, '_wandb': {}}
+2026-12-13 21:48:47,014 INFO    MainThread:10104 [wandb_init.py:init():836] starting backend
+2026-12-13 21:48:47,014 INFO    MainThread:10104 [wandb_init.py:init():851] sending inform_init request
+2026-12-13 21:48:47,019 INFO    MainThread:10104 [wandb_init.py:init():856] backend started and connected
+2026-12-13 21:48:47,021 INFO    MainThread:10104 [wandb_run.py:_label_probe_notebook():1213] probe notebook
+2026-12-13 21:48:47,084 INFO    MainThread:10104 [wandb_init.py:init():926] updated telemetry
+2026-12-13 21:48:47,084 INFO    MainThread:10104 [wandb_init.py:init():944] communicating run to backend with 90.0 second timeout
