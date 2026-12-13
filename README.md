@@ -1,5 +1,4 @@
 # Air Quality Prediction
----
 
 ## Overview
 
