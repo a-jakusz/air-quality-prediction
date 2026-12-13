@@ -1,7 +1,5 @@
 # Air Quality Prediction
 
-## Overview
-
 Our task is to find and establish the best model for predicting whether the level of PM2.5 will be high in the next 6 hours, based on the past 24 hours of data.
 
 Link to the [dataset](https://www.kaggle.com/competitions/mllab-task6/overview).
