@@ -1,4 +1,4 @@
-# Air Quality Prediction
+<h1 align="center">Air Quality Prediction</h1>
 
 Our task is to find and establish the best model for predicting whether the level of PM2.5 will be high in the next 6 hours, based on the past 24 hours of data.
 
